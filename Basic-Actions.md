@@ -4,7 +4,7 @@
   ### Melee Attack
  Attack an egg or alien without a weapon.
   ### Escape Combat
-  Resolve an intruder attack, and move your character to the chosen neighboring room if they survive. If you die place a character corpse in the room the player died in. The player is no longer in the game.
+  Resolve an intruder attack, and move your character to the chosen neighboring room if they survive. If you die place a character corpse in the room the player tried to escape from. The player is no longer in the game.
 ## Non-combat Actions
   ### Move:
  Move your character to the neighboring room **if there is not a closed door between you and the room**. Roll the noise die to determine where to put a noise marker or resolve an Alien encounter if there is already a noise marker.
