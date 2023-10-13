@@ -1,8 +1,11 @@
 * Basic Actions:
 * Combat Actions:
-  * Shoot: Shoot an alien in the same room as you.
+  * Shoot: Shoot an alien in the same room as you. Or shoot an egg out of combat.
+  * Melee Attack: Attack an egg or alien without a weapon.
+  * Escape Room: Resolve a 
 * Non-combat Actions:
-  * Movement: Move your character to the neighboring room **if there is not a closed door between you and the room**. Roll the noise die to determine where to put a noise marker or resolve an Alien encounter.
+  * Movement: Move your character to the neighboring room **if there is not a closed door between you and the room**. Roll the noise die to determine where to put a noise marker or resolve an Alien encounter if there is already a noise marker.
   * Careful Movement: Move to the neighboring room without placing any noise markers **if the room you are moving to does not have noise markers in every corridor.**
-* Actions in our out of Combat:
+  * Trade: Give or swap an item card including equipped weapons with any player in the same room. Cannot trade ammo inside weapons.
+* Other Actions:
   * Pickup Heavy Object: Pick up a character corpse, intruder carcass, or an intruder egg.
