@@ -12,4 +12,5 @@
  Move to the neighboring room without placing any noise markers **if the room you are moving to does not have noise markers in every corridor.**
   ### Trade: Give or swap an item card including equipped weapons with any player in the same room. Cannot trade ammo inside weapons.
 ## Other Actions
-  * Pickup Heavy Object: Pick up a character corpse, intruder carcass, or an intruder egg.
+  ### Pickup Heavy Object
+Pick up a character corpse, intruder carcass, or an intruder egg.
