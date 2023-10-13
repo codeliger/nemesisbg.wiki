@@ -11,3 +11,5 @@
 * If the self-destruct sequence is activated: Decrease the self-destruct track by 1
 * If an intruder is in the same room as a player resolve an Intruder Attack
 * If there is fire in the same room as an intruder resolve Fire Damage
+* Resolve an event card from the event deck
+* Pick an intruder from the intruder bag and resolve the Intruder Bag Development
