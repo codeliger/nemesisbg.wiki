@@ -6,3 +6,5 @@ Triggered Events are events that happen when something happens during the player
   * All escape pods are flipped over into the unlocked state
 * The time track reaches the blue space.
   * The hibernatorium can be used for hibernation.
+* the self destruct track reaches the first yellow space:
+  * The self-destruct sequence can no longer be stopped.
