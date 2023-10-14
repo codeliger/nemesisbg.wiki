@@ -46,4 +46,10 @@
 * Place the other markers, tokens, and dice next to the board.
 * Place 1 status marker on the green space of the time track.
 ![2023-10-14_10-30_2](https://github.com/codeliger/nemesisbg/assets/9361348/86711333-970f-4eda-b750-6fbab831f613)
+* Pick as many numbered player help cards as there are players starting at 1. Shuffle and deal one to each player. These cards determine character selection order.
+* Give each player an inventory holder corresponding to their help card number.
+* Sort the Corporate and Personal objective deck and remove any cards that do not match the amount of players playing.
 
+![image](https://github.com/codeliger/nemesisbg/assets/9361348/a461521b-639a-4d53-a2a6-80135b36aa71)
+* Seperate and shuffle the corporate and personal objectives decks and in player order have each player select 1 personal and 1 corporate objective.
+* Keep these cards secret from each other.
