@@ -47,11 +47,20 @@
 * Place 1 status marker on the green space of the time track.
 ![2023-10-14_10-30_2](https://github.com/codeliger/nemesisbg/assets/9361348/86711333-970f-4eda-b750-6fbab831f613)
 * Pick as many numbered player help cards as there are players starting at 1. Shuffle and deal one to each player. These cards determine character selection order.
+
+![2023-10-14_10-39](https://github.com/codeliger/nemesisbg/assets/9361348/e00c6624-6991-4740-82a6-8d2a169f187c)
 * Give each player an inventory holder corresponding to their help card number.
 * Sort the Corporate and Personal objective deck and remove any cards that do not match the amount of players playing.
 
 ![image](https://github.com/codeliger/nemesisbg/assets/9361348/a461521b-639a-4d53-a2a6-80135b36aa71)
-* Seperate and shuffle the corporate and personal objectives decks and in player order have each player select 1 personal and 1 corporate objective.
+* Separate and shuffle the corporate and personal objectives decks and in player order have each player select 1 personal and 1 corporate objective.
 * Keep these cards secret from each other.
 * Shuffle all character draft cards and have each player draw 2 cards, and discard the one they don't want to play. Shuffle the discarded back into the deck and repeat for each player in player card order.
+
+![2023-10-14_10-39_1](https://github.com/codeliger/nemesisbg/assets/9361348/02bb7ca5-e110-4b39-9d9c-8809a8a4f477)
 * Give each character the corresponding player board , miniature, character action cards deck, start item card, full ammo for their starting weapon, and 2 character quest item cards.
+
+![2023-10-14_10-41](https://github.com/codeliger/nemesisbg/assets/9361348/6a44a980-9474-4413-83b0-d976cb45d35b)
+![2023-10-14_10-39_2](https://github.com/codeliger/nemesisbg/assets/9361348/480cc4b2-e873-4a20-aa3a-0831c6bcc760)
+![2023-10-14_10-39_3](https://github.com/codeliger/nemesisbg/assets/9361348/652ff7c2-2298-4c38-83c8-d8760a7f89a9)
+![2023-10-14_10-39_4](https://github.com/codeliger/nemesisbg/assets/9361348/87ecbc52-3cc5-478a-813b-3b23d2dc599b)
