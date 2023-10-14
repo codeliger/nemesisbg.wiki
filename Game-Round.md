@@ -15,3 +15,6 @@
 * If there is fire in the same room as an intruder resolve Fire Damage
 * Resolve an event card from the event deck
 * Pick an intruder from the intruder bag and resolve the Intruder Bag Development
+
+## Triggered Events
+ See [Triggered Events]
