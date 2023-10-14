@@ -8,4 +8,5 @@
 ![Exploration Toklens](https://github.com/codeliger/nemesisbg/assets/9361348/1c3cf6dd-f51e-41c9-8e82-e028d3459705)
 * Place one random exploration token face down on each room tile on the board.
 * Take the coordinates card and place one randomly face down on the space next to the cockpit.
+![Cockpit](https://github.com/codeliger/nemesisbg/assets/9361348/23949b11-dc0f-43db-ab5d-57da6ca0acda)
 
