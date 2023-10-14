@@ -1,10 +1,10 @@
-* Select the basic or advanced side of the board. The basic side of the board is marked with 
-![2023-10-14_10-03](https://github.com/codeliger/nemesisbg/assets/9361348/0d222a7d-50f7-49a0-809e-adb8d9c226c3)
+* Select the basic or advanced side of the board. The basic side of the board is marked with >>>:
+![Basic Board Icon](https://github.com/codeliger/nemesisbg/assets/9361348/0d222a7d-50f7-49a0-809e-adb8d9c226c3)
 * Shuffle all Room 2 tiles without looking at them.
 * Place Room 2 tiles face down on sections marked with a 2.
 * Shuffle all the Room 1 tiles without looking at them.
 * Shuffle all exploration tokens.
-![2023-10-14_10-03](https://github.com/codeliger/nemesisbg/assets/9361348/577b7904-f813-4b32-94ce-7570c88a263e)
+![Exploration Toklens](https://github.com/codeliger/nemesisbg/assets/9361348/1c3cf6dd-f51e-41c9-8e82-e028d3459705)
 * Place one random exploration token face down on each room tile on the board.
-* 
+
 
