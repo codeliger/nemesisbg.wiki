@@ -8,3 +8,4 @@ Triggered Events are events that happen when something happens during the player
   * The hibernatorium can be used for hibernation.
 * the self destruct track reaches the first yellow space:
   * The self-destruct sequence can no longer be stopped.
+* If you are instructed to place a 9th fire marker the ship explodes and the game ends.
