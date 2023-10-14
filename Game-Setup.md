@@ -1,4 +1,5 @@
-* Select the basic or advanced side of the board. The basic side of the board is marked with 
+* Select the basic or advanced side of the board. The basic side of the board is marked with **>>>**
+
 ![Basic Board Icon](https://github.com/codeliger/nemesisbg/assets/9361348/0d222a7d-50f7-49a0-809e-adb8d9c226c3)
 * Shuffle all Room 2 tiles without looking at them.
 * Place Room 2 tiles face down on sections marked with a 2.
@@ -7,6 +8,20 @@
 
 ![Exploration Toklens](https://github.com/codeliger/nemesisbg/assets/9361348/1c3cf6dd-f51e-41c9-8e82-e028d3459705)
 * Place one random exploration token face down on each room tile on the board.
-* Take the coordinates card and place one randomly face down on the space next to the cockpit.
+* Take a random coordinates card and place one face down on the space next to the cockpit.
+
+![2023-10-14_10-12](https://github.com/codeliger/nemesisbg/assets/9361348/8cb969c9-ff0b-4b4e-81c4-96fcd0a5d114)
 ![Cockpit](https://github.com/codeliger/nemesisbg/assets/9361348/23949b11-dc0f-43db-ab5d-57da6ca0acda)
+* Place 1 status marker on the B space of the Destination track. This is the default destination.
+* Take the corresponding amount of escape pods and place the lowest numbered Escape Pod in Section A and then place the next in numerical order in Section B:
+  * 1-2 players: 2 escape pods
+  * 3-4 players: 3 escape pods
+  * 5 players: 4 escape pods
+
+![2023-10-14_10-17](https://github.com/codeliger/nemesisbg/assets/9361348/ccb0c895-a7d5-46dd-a721-624040281643)
+* Take two tokens for each engine both marked the same numbers 1, 2, 3 and shuffle and place them face down on the corresponding engine sections.
+* Place the intruder board on the table and place 5 eggs and 3 shuffled weakness cards face down in the corresponding spaces.
+
+![2023-10-14_10-20](https://github.com/codeliger/nemesisbg/assets/9361348/5b816637-011b-4b33-b916-acac08f3890d)
+
 
