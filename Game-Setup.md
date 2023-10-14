@@ -64,3 +64,10 @@
 ![2023-10-14_10-39_2](https://github.com/codeliger/nemesisbg/assets/9361348/480cc4b2-e873-4a20-aa3a-0831c6bcc760)
 ![2023-10-14_10-39_3](https://github.com/codeliger/nemesisbg/assets/9361348/652ff7c2-2298-4c38-83c8-d8760a7f89a9)
 ![2023-10-14_10-39_4](https://github.com/codeliger/nemesisbg/assets/9361348/87ecbc52-3cc5-478a-813b-3b23d2dc599b)
+* Place all player characters in the hibernatorium.
+* Give player 1 the first player token.
+* Place the blue character corpse token in the hibernatorium.
+
+![image](https://github.com/codeliger/nemesisbg/assets/9361348/ac24589d-e7b6-4dcc-aa81-3d6b814962d6)
+![image](https://github.com/codeliger/nemesisbg/assets/9361348/3a498d6a-faea-460b-ba99-8cd049cebe40)
+
