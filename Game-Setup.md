@@ -4,6 +4,7 @@
 * Place Room 2 tiles face down on sections marked with a 2.
 * Shuffle all the Room 1 tiles without looking at them.
 * Shuffle all exploration tokens.
+
 ![Exploration Toklens](https://github.com/codeliger/nemesisbg/assets/9361348/1c3cf6dd-f51e-41c9-8e82-e028d3459705)
 * Place one random exploration token face down on each room tile on the board.
 
