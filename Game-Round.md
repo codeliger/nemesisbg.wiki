@@ -17,4 +17,15 @@
 * Pick an intruder from the intruder bag and resolve the Intruder Bag Development
 
 ## Triggered Events
- See [Triggered Events](https://github.com/codeliger/nemesisbg/wiki/Triggered-Events)
+[Triggered Events](https://github.com/codeliger/nemesisbg/wiki/Triggered-Events) are events that happen when something happens during the player or event phase.
+
+* The first Alien (not an egg) is encountered on the board.
+  * Each player must **secretly** discard one of their two objective cards (corporate or personal)
+* A player's character dies.
+  * All escape pods are flipped over into the unlocked state
+* The time track reaches the blue space.
+  * The hibernatorium can be used for hibernation.
+* the self destruct track reaches the first yellow space:
+  * The self-destruct sequence can no longer be stopped.
+
+ See 
