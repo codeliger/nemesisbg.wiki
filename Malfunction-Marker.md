@@ -1,3 +1,4 @@
+![image](https://github.com/codeliger/nemesisbg/assets/9361348/bac4f100-0dac-483d-94ee-2df1755fe596)
 * If there is a malfunction marker in a room the room action is no longer available.
 * Computers cannot be used in rooms with malfunction markers.
 
