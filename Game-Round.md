@@ -17,4 +17,4 @@
 * Pick an intruder from the intruder bag and resolve the Intruder Bag Development
 
 ## Triggered Events
- See [Triggered Events]
+ See [Triggered Events](https://github.com/codeliger/nemesisbg/wiki/Triggered-Events)
