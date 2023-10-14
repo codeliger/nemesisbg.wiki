@@ -54,7 +54,7 @@
 
 ![image](https://github.com/codeliger/nemesisbg/assets/9361348/a461521b-639a-4d53-a2a6-80135b36aa71)
 * Separate and shuffle the corporate and personal objectives decks and in player order have each player select 1 personal and 1 corporate objective.
-_* Each player must keep these cards secret._
+*  _Each player must keep these cards secret._
 * Shuffle all character draft cards and have each player draw 2 cards, and discard the one they don't want to play. Shuffle the discarded back into the deck and repeat for each player in player card order.
 
 ![2023-10-14_10-39_1](https://github.com/codeliger/nemesisbg/assets/9361348/02bb7ca5-e110-4b39-9d9c-8809a8a4f477)
