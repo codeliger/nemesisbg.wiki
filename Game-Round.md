@@ -1,6 +1,6 @@
 # Game Round
 > **Note**
-> Passing passes an entire Game Round not just a player turn.
+> You can only pass an entire game round and not a single turn.
 ## Player Round
 * While any player has action cards and has not passed:
   * The first player token is passed to the player on the left
