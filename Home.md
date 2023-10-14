@@ -1,4 +1,1 @@
-# Game Setup
-# Global Events
-# Round Order
-
+[Game Setup](https://github.com/codeliger/nemesisbg/wiki/Game-Setup)
