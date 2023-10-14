@@ -70,4 +70,4 @@
 
 ![image](https://github.com/codeliger/nemesisbg/assets/9361348/ac24589d-e7b6-4dcc-aa81-3d6b814962d6)
 ![image](https://github.com/codeliger/nemesisbg/assets/9361348/3a498d6a-faea-460b-ba99-8cd049cebe40)
-
+* Start the [Game Round](https://github.com/codeliger/nemesisbg/wiki/Game-Round)
