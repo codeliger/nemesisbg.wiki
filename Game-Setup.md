@@ -23,5 +23,17 @@
 * Place the intruder board on the table and place 5 eggs and 3 shuffled weakness cards face down in the corresponding spaces.
 
 ![2023-10-14_10-20](https://github.com/codeliger/nemesisbg/assets/9361348/5b816637-011b-4b33-b916-acac08f3890d)
+* Put tokens inside the intruder bag:
+  * 1 Blank
+  * 4 Larvae
+  * 1 Creeper
+  * 1 Queen
+  * 3 Adults
+* Add 1 adult intruder to the bag for each player playing
+
+![2023-10-14_10-22](https://github.com/codeliger/nemesisbg/assets/9361348/bce5362d-5421-4119-b58c-03fa22e9ab7c)
+* Place the remaining intruder tokens and all intruder carcass tokens near the game board for later use.
+* Shuffle and place the Event, Intruder Attack, Contamination, and Serious Wound decks face down next to the board.
+
 
 
