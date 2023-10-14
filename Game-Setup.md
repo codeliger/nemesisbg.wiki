@@ -35,5 +35,12 @@
 * Place the remaining intruder tokens and all intruder carcass tokens near the game board for later use.
 * Shuffle and place the Event, Intruder Attack, Contamination, and Serious Wound decks face down next to the board.
 
+![2023-10-14_10-26](https://github.com/codeliger/nemesisbg/assets/9361348/4127b8c5-fac9-4e96-a5fe-79c5631545c7)
+![2023-10-14_10-25_1](https://github.com/codeliger/nemesisbg/assets/9361348/fbff5b9f-662b-4757-843d-f81bbed9898b)
+![2023-10-14_10-25_2](https://github.com/codeliger/nemesisbg/assets/9361348/8287a8fb-5ea7-48ab-9635-fa3feda2a861)
+![2023-10-14_10-25](https://github.com/codeliger/nemesisbg/assets/9361348/da66d04a-9de8-48fc-be31-be9f3b5a40e9)
 
+* Place the crafted items and Contamination Scanner card next to the 3 Item decks.
+* Place the other markers, tokens, and dice next to the board.
+* Place 1 status marker on the green space of the time track.
 
