@@ -53,3 +53,5 @@
 ![image](https://github.com/codeliger/nemesisbg/assets/9361348/a461521b-639a-4d53-a2a6-80135b36aa71)
 * Seperate and shuffle the corporate and personal objectives decks and in player order have each player select 1 personal and 1 corporate objective.
 * Keep these cards secret from each other.
+* Shuffle all character draft cards and have each player draw 2 cards, and discard the one they don't want to play. Shuffle the discarded back into the deck and repeat for each player in player card order.
+* Give each character the corresponding player board , miniature, character action cards deck, start item card, full ammo for their starting weapon, and 2 character quest item cards.
