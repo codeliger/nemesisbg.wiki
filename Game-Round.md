@@ -5,7 +5,7 @@
 * While any player has action cards and has not passed:
   * The first player token is passed to the player on the left
   * Each player draws 5 action cards
-  * In clockwise order a player does 2 player actions OR 1 player action and passes a round or passes a round
+  * In clockwise order a player performs 2 player actions OR 1 player action and passes a round or passes a round
 * If any player is in the same room as fire and they are out of cards or passed, resolve Fire Damage
 
 ## Event Round
