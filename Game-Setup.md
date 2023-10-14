@@ -13,6 +13,8 @@
 ![2023-10-14_10-12](https://github.com/codeliger/nemesisbg/assets/9361348/8cb969c9-ff0b-4b4e-81c4-96fcd0a5d114)
 ![Cockpit](https://github.com/codeliger/nemesisbg/assets/9361348/23949b11-dc0f-43db-ab5d-57da6ca0acda)
 * Place 1 status marker on the B space of the Destination track. This is the default destination.
+
+![2023-10-14_10-30_3](https://github.com/codeliger/nemesisbg/assets/9361348/90688125-9102-4c4a-abdb-bdabccfb12ee)
 * Take the corresponding amount of escape pods and place the lowest numbered Escape Pod in Section A and then place the next in numerical order in Section B:
   * 1-2 players: 2 escape pods
   * 3-4 players: 3 escape pods
@@ -43,4 +45,5 @@
 * Place the crafted items and Contamination Scanner card next to the 3 Item decks.
 * Place the other markers, tokens, and dice next to the board.
 * Place 1 status marker on the green space of the time track.
+![2023-10-14_10-30_2](https://github.com/codeliger/nemesisbg/assets/9361348/86711333-970f-4eda-b750-6fbab831f613)
 
